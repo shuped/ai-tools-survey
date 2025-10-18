@@ -1,4 +1,4 @@
-# AI Tools Survey for Small Investment Firms in Saskatchewan
+# AI Tools Survey for Small Investment Firms in Canada
 ## Budget-Optimized Technology Stack for 3-Person Portfolio Management Team
 
 **Document Version:** 1.0
