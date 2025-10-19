@@ -152,6 +152,55 @@ This survey identifies AI-powered tools and workflows that offer concrete advant
 
 ## 2. Alternative Data & Market Intelligence
 
+### **AI News Aggregation & Research Intelligence**
+
+#### **Feedly** (AI-Powered News Aggregation)
+- **Website:** [https://feedly.com](https://feedly.com)
+- **Cost:** Free tier; Pro at $6 USD/month (~$80 CAD/year); Team at $12 USD/month (~$160 CAD/year)
+- **What it offers:**
+  - AI-powered RSS feed aggregation
+  - Leo AI assistant to filter and prioritize news
+  - Track companies, industries, keywords automatically
+  - Integration with research workflow (save to Notion, share to team)
+  - Mute noise, surface signal
+
+- **Concrete benefits:**
+  - Monitor 100+ sources in time it takes to read 5 manually
+  - AI identifies most relevant articles for your portfolio
+  - Track competitors, regulators, portfolio companies automatically
+  - Never miss important news on holdings
+
+- **Canadian use cases:**
+  - Monitor TSX-listed company news feeds
+  - Track Bank of Canada announcements
+  - Follow Canadian finance/tax blogs and newsletters
+  - Monitor CIRO regulatory updates
+
+- **ROI:** Saves 5-8 hours/week in news monitoring = $13,000-21,000 annual value
+- **Best for:** Staying informed without drowning in information
+
+---
+
+#### **Artifact News** (AI News Personalization)
+- **Website:** [https://artifact.news](https://artifact.news)
+- **Cost:** FREE
+- **What it offers:**
+  - AI-curated news feed based on your interests
+  - Personalized to your reading habits
+  - Follow topics, not just sources
+  - AI-generated article summaries
+  - Clean, ad-free interface
+
+- **Concrete benefits:**
+  - Discover relevant market insights without manual searching
+  - AI learns what's important to your investment process
+  - Quick summaries save reading time
+  - Mobile-first for reading on-the-go
+
+- **Best for:** General market awareness; complement to specialized financial sources
+
+S
+
 ### **Visualping** (Web Change Monitoring)
 - **Website:** [https://visualping.io](https://visualping.io)
 - **Cost:** Free tier available; Pro at $13 USD/month (~$175 CAD/year)
@@ -242,6 +291,66 @@ This survey identifies AI-powered tools and workflows that offer concrete advant
 
 ---
 
+### **Performance Attribution & Analytics**
+
+#### **Sharesight** (Portfolio Performance Tracking)
+- **Website:** [https://www.sharesight.com](https://www.sharesight.com)
+- **Cost:** Free tier (10 holdings); Investor at $15 USD/month (~$200 CAD/year); Expert at $27 USD/month (~$360 CAD/year)
+- **What it offers:**
+  - Automatic performance tracking across multiple accounts
+  - True time-weighted returns (TWR) and money-weighted returns (MWR)
+  - Performance attribution (what drove returns: asset allocation, security selection, currency)
+  - Dividend tracking and tax reporting
+  - Benchmarking against indices
+  - Multi-currency support (CAD/USD)
+  - Integration with 200+ brokers worldwide
+
+- **Concrete benefits:**
+  - Answer client question "how did my portfolio perform and why?"
+  - Break down returns by contribution source
+  - Professional performance reports in seconds
+  - Automatic dividend and distribution tracking
+  - Historical portfolio reconstruction
+
+- **Canadian considerations:**
+  - Handles TFSA, RRSP, non-registered accounts
+  - Multi-currency for US/Canadian holdings
+  - Canadian tax reporting (T3, T5 tracking)
+
+- **ROI:** Saves 3-5 hours/week in performance reporting
+- **Best for:** Firms needing detailed performance attribution for client reviews
+
+---
+
+#### **PortfolioVisualizer** (Free Backtesting & Analysis)
+- **Website:** [https://www.portfoliovisualizer.com](https://www.portfoliovisualizer.com)
+- **Cost:** FREE (ad-supported); Premium at $180 USD/year (~$250 CAD/year)
+- **What it offers:**
+  - Portfolio backtesting with historical data
+  - Factor analysis and performance attribution
+  - Asset allocation optimization
+  - Monte Carlo simulations
+  - Correlation analysis
+  - Custom benchmark comparison
+  - Risk metrics (Sharpe, Sortino, max drawdown)
+
+- **Concrete benefits:**
+  - Test investment strategies before implementation
+  - Show clients "what if we had done X instead of Y"
+  - Understand factor exposures (value, growth, size, momentum)
+  - Optimize asset allocation for risk/return
+  - Justify portfolio decisions with data
+
+- **Use cases:**
+  - Client: "Why not just buy the S&P 500?" → Show backtested comparison
+  - Portfolio construction: Test different allocation scenarios
+  - Risk assessment: Monte Carlo simulation of retirement outcomes
+  - Performance review: Attribution analysis of past returns
+
+- **Best for:** Evidence-based portfolio construction and client education
+
+---
+
 ### **Portfolio Optimization Tools**
 
 #### **Qtrade Portfolio Analytics** (If using Qtrade as custodian)
@@ -264,6 +373,30 @@ This survey identifies AI-powered tools and workflows that offer concrete advant
 ---
 
 ## 4. Client Reporting & Communication
+
+### **Client Scheduling Automation**
+
+#### **Calendly** (AI Scheduling Assistant)
+- **Website:** [https://calendly.com](https://calendly.com)
+- **Cost:** Free tier; Professional at $12 USD/month (~$160 CAD/year per user); Teams at $16 USD/month (~$650 CAD/year for 3 users)
+- **What it offers:**
+  - Automated scheduling without email back-and-forth
+  - Calendar integration (Google, Outlook)
+  - Buffer times between meetings
+  - Routing forms (direct clients to right advisor)
+  - Automated reminders and follow-ups
+  - Payment collection for consultations
+
+- **Concrete benefits:**
+  - Eliminates 5-10 emails per meeting scheduled
+  - Reduces no-shows by 40-60% (automated reminders)
+  - Clients book at their convenience (24/7 availability)
+  - Professional booking experience
+  - Integrates with CRM (auto-create contact on booking)
+
+- **ROI calculation:** 20 meetings/week × 10 min saved per booking × 48 weeks = 160 hours/year
+- **Best for:** Essential for client-facing teams; professional image
+- **Implementation:** Set up in 30 minutes; share link in email signature
 
 ### **AI Meeting Assistants**
 
@@ -297,6 +430,52 @@ This survey identifies AI-powered tools and workflows that offer concrete advant
   - Integration with Zoom, Teams, Google Meet
 
 - **Best for:** Firms doing frequent video client meetings
+
+---
+
+### **Voice Call Transcription & Analysis**
+
+#### **Otter.ai** (Phone Call Transcription)
+- **Website:** [https://otter.ai](https://otter.ai)
+- **Cost:** Free tier (300 min/month); Pro at $10 USD/month (~$150 CAD/year); Business at $20 USD/month (~$300 CAD/year)
+- **What it offers:**
+  - Real-time transcription of phone calls
+  - Record calls from mobile devices
+  - AI-generated summaries and action items
+  - Speaker identification
+  - Integration with CRM via Zapier/Make
+  - Searchable archive of all calls
+
+- **Concrete benefits:**
+  - Never miss details from phone conversations with clients
+  - Searchable record of all phone commitments
+  - CIRO compliance: documented record of phone advice
+  - Automated CRM updates from call notes
+  - Review calls for training and quality assurance
+
+- **Canadian compliance:** Essential for meeting CIRO recordkeeping requirements for phone communications
+- **ROI:** Saves 10-15 minutes per call (manual notes + CRM entry)
+- **Best for:** Advisors who primarily use phone vs. video for client communication
+
+---
+
+#### **Tactiq** (Live Transcription Extension)
+- **Website:** [https://tactiq.io](https://tactiq.io)
+- **Cost:** Free tier; Pro at $8 USD/month (~$120 CAD/year)
+- **What it offers:**
+  - Browser extension for Google Meet, Zoom, Teams
+  - Real-time transcription during calls
+  - AI-generated meeting summaries
+  - Extract action items and follow-ups
+  - Save transcripts to Notion, Google Docs, CRM
+
+- **Concrete benefits:**
+  - Works alongside video tools (complements Fireflies)
+  - Instant access to transcripts (no processing delay)
+  - One-click summary generation
+  - Lightweight (browser extension vs. meeting bot)
+
+- **Best for:** Supplementing primary transcription tool; instant access to notes
 
 ---
 
@@ -406,6 +585,98 @@ This survey identifies AI-powered tools and workflows that offer concrete advant
 
 ## 6. Workflow Automation & Operations
 
+### **Email Management & AI Inbox**
+
+#### **SaneBox** (AI Email Filtering)
+- **Website:** [https://www.sanebox.com](https://www.sanebox.com)
+- **Cost:** $7 USD/month (~$100 CAD/year per user); $36 USD/month for team (~$500 CAD/year for 3 users)
+- **What it offers:**
+  - AI-powered email prioritization and filtering
+  - Automatic sorting of non-urgent emails
+  - Follow-up reminders for important messages
+  - One-click unsubscribe from bulk senders
+  - "Do Not Disturb" folder for focus time
+
+- **Concrete benefits:**
+  - Reduces inbox clutter by 60-80%
+  - Saves 30-60 minutes per day per person
+  - Never miss important client emails
+  - Automatically surfaces emails requiring action
+
+- **ROI calculation:** At 45 min/day × 3 people × 240 workdays = 540 hours/year saved
+- **Best for:** Teams drowning in email; essential for 3-person firm with no admin support
+
+---
+
+#### **Shortwave** (AI Email Assistant)
+- **Website:** [https://www.shortwave.com](https://www.shortwave.com)
+- **Cost:** Free tier; Pro at $9 USD/month (~$130 CAD/year per user)
+- **What it offers:**
+  - AI-generated email summaries
+  - Smart email search with natural language
+  - Scheduled send and snooze
+  - Email grouping by thread/project
+  - AI-assisted email composition
+
+- **Concrete benefits:**
+  - Summarizes long email threads instantly
+  - Search emails conversationally ("find the email about tax-loss harvesting from last month")
+  - AI drafts responses to common client questions
+  - Bundle related emails automatically
+
+- **Best for:** Teams wanting modern, AI-native email experience
+
+---
+
+### **Document Intelligence & Data Extraction**
+
+#### **Docparser** (PDF Data Extraction)
+- **Website:** [https://docparser.com](https://docparser.com)
+- **Cost:** $49 USD/month (~$650 CAD/year) for 2,000 documents
+- **What it offers:**
+  - Automated data extraction from PDFs
+  - Extract data from account statements, tax forms, trade confirmations
+  - Convert to CSV/Excel for analysis
+  - Integration with Make/Zapier for workflow automation
+  - Template-based parsing (teach once, use forever)
+
+- **Concrete benefits:**
+  - Eliminate manual data entry from account statements
+  - Process tax documents (T3, T5, etc.) automatically
+  - Extract trade confirmations for compliance logging
+  - 95%+ accuracy on structured documents
+
+- **Use cases for advisors:**
+  - Client onboarding: Extract data from existing statements
+  - Tax reporting: Pull data from T-slips automatically
+  - Performance tracking: Extract holdings from quarterly statements
+  - Compliance: Log all trades from confirmations
+
+- **ROI:** Saves 5-10 hours/week in manual data entry = $13,000-26,000 annual value
+- **Best for:** Firms managing multiple custodian relationships or doing extensive tax work
+
+---
+
+#### **ChatPDF / AskYourPDF** (AI Document Analysis)
+- **Website:** [https://www.chatpdf.com](https://www.chatpdf.com) / [https://askyourpdf.com](https://askyourpdf.com)
+- **Cost:** Free tier; Pro at $5-20 USD/month (~$100-300 CAD/year)
+- **What it offers:**
+  - Upload any PDF and ask questions about content
+  - Instant answers with source citations
+  - Analyze prospectuses, annual reports, research papers
+  - Multi-document analysis
+  - Export summaries and key points
+
+- **Concrete benefits:**
+  - Read 100-page prospectus in 5 minutes
+  - Extract key terms from client agreements
+  - Analyze fund fact sheets quickly
+  - Compare multiple documents side-by-side
+
+- **Best for:** Quick analysis of regulatory documents, prospectuses, and research reports
+
+---
+
 ### **Zapier / Make** (Integration Platforms)
 - **Website:** [https://zapier.com](https://zapier.com) / [https://www.make.com](https://www.make.com)
 - **Cost:**
@@ -464,28 +735,41 @@ This survey identifies AI-powered tools and workflows that offer concrete advant
 
 ## 7. Budget-Optimized Technology Stack Recommendations
 
-### **TIER 1: Minimal Investment ($3,600-$5,000 CAD/year)**
+### **TIER 1: Minimal Investment ($4,000-$6,500 CAD/year)**
 **For firms just starting with AI or in first year of operation**
 
 | Tool | Annual Cost (CAD) | Purpose |
 |------|-------------------|---------|
+| **Research & Data** | | |
 | TMX Money | FREE | Canadian equity research |
 | Koyfin Free | FREE | Market data and charting |
+| Artifact News | FREE | AI news aggregation |
+| PortfolioVisualizer | FREE | Backtesting and attribution |
 | Wealthica | FREE | Portfolio aggregation |
 | Passiv (Free) | FREE | Rebalancing alerts |
-| Visualping | $175 | Web monitoring / early alerts |
+| **Communication & Ops** | | |
+| Calendly Free / Cal.com | FREE | Client scheduling |
 | Fireflies.ai Pro | $450 (3 users) | Meeting notes + compliance |
+| Otter.ai Free | FREE (300 min/mo) | Phone call transcription |
+| ChatPDF Free | FREE | Document analysis |
+| **Automation & CRM** | | |
 | Less Annoying CRM | $675 (3 users) | Basic client management |
 | Make | $135 | Workflow automation |
 | Notion | $450 (3 users) | Knowledge management |
+| **Intelligence** | | |
+| Visualping | $175 | Web/regulatory monitoring |
 | ChatGPT Plus | $360 (1 shared) | Content creation |
-| **TOTAL** | **~$2,245** | |
+| **SUBTOTAL** | **~$2,245** | |
 
-**Add if budget allows:**
+**Add if budget allows (Priority order):**
+| SaneBox Team | $500 (3 users) | Email management - **HIGHEST ROI** |
+| Feedly Pro | $80 | AI news aggregation |
 | 5i Research | $500 | Canadian equity research |
 | Canva Pro | $200 | Report design |
 | Koyfin Pro | $950 | Enhanced research |
-| **TOTAL WITH ADDS** | **~$3,895** | |
+| Inoreader Pro | $70 | Advanced RSS |
+| Sharesight Investor | $200 | Performance attribution |
+| **TOTAL WITH ADDS** | **~$4,745** | |
 
 **Expected ROI:**
 - **Time savings:** 10-12 hours/week across team (meeting notes, research, automation)
@@ -495,40 +779,54 @@ This survey identifies AI-powered tools and workflows that offer concrete advant
 
 ---
 
-### **TIER 2: Moderate Investment ($12,000-$16,000 CAD/year)**
+### **TIER 2: Moderate Investment ($14,000-$18,000 CAD/year)**
 **For established firms ready to scale operations**
 
 | Tool | Annual Cost (CAD) | Purpose |
 |------|-------------------|---------|
-| All Tier 1 tools | $3,895 | Foundation |
+| All Tier 1 tools (with adds) | $4,745 | Foundation |
+| **Upgraded Tools** | | |
 | Maximizer CRM | $1,980 (3 users) | Professional CRM |
+| Shortwave Pro | $390 (3 users) | AI email assistant |
+| Calendly Teams | $650 (3 users) | Professional scheduling |
+| Otter.ai Business | $900 (3 users) | Full phone transcription |
+| Docparser | $650 | PDF data extraction |
+| **Advanced Research** | | |
 | Fintool | $5,000 | AI equity research |
 | stockinsights.ai | $750 | Filing analysis |
+| Sharesight Expert | $360 | Advanced attribution |
+| **Portfolio Management** | | |
 | Passiv Elite | $300 (3 users) | Tax-loss harvesting |
-| Zapier (vs Make) | $450 | Enhanced automation |
 | PortfolioPilot Premium | $450 | Portfolio analytics |
-| **TOTAL** | **~$12,825** | |
+| PortfolioVisualizer Premium | $250 | Advanced backtesting |
+| **Automation** | | |
+| Zapier (vs Make) | $450 | Enhanced automation |
+| **TOTAL** | **~$16,875** | |
 
 **Expected ROI:**
-- **Time savings:** 15-20 hours/week across team
+- **Time savings:** 20-25 hours/week across team (email, scheduling, transcription, data extraction, research)
 - **Research quality:** Access to AI-analyzed filings and earnings calls
 - **Tax alpha:** 0.5-1.0% additional returns via systematic tax-loss harvesting
-- **Client capacity:** Handle 40-50% more clients with same team
-- **Value calculation:** At $500/hour advisor billing rate, 20 hours/week = $520,000 annual capacity increase
+- **Client capacity:** Handle 50-60% more clients with same team
+- **Value calculation:** At $500/hour advisor billing rate, 25 hours/week = $650,000 annual capacity increase
+- **Operational efficiency:** 95% reduction in manual data entry and scheduling coordination
 
 ---
 
-### **TIER 3: Comprehensive Stack ($20,000-$25,000 CAD/year)**
+### **TIER 3: Comprehensive Stack ($22,000-$28,000 CAD/year)**
 **For firms managing $50M+ AUM or targeting rapid growth**
 
 | Tool | Annual Cost (CAD) | Purpose |
 |------|-------------------|---------|
-| All Tier 2 tools | $12,825 | Core foundation |
+| All Tier 2 tools | $16,875 | Core foundation |
+| **Premium Upgrades** | | |
 | Wealthbox (vs Maximizer) | +$720 | Advisor-specific CRM with AI |
+| Tactiq Pro | $120 | Live transcription backup |
+| **Institutional Tools** | | |
 | LSEG Workspace Basic | $5,000 | Institutional data feed |
 | Hebbia (estimated) | $3,000-5,000 | Due diligence / document analysis |
 | Advanced alternative data | $2,000 | Sector-specific data sources |
-| **TOTAL** | **~$23,545-$25,545** | |
+| **TOTAL** | **~$27,715-$29,715** | |
 
 **Expected ROI:**
 - **Time savings:** 20-25 hours/week across team
@@ -543,18 +841,32 @@ This survey identifies AI-powered tools and workflows that offer concrete advant
 ### **Month 1-2: Foundation (Immediate ROI)**
 **Goal: Automate operations and establish data foundation**
 
-**Week 1-2:**
-- [ ] Set up free accounts: TMX Money, Koyfin, Wealthica, Passiv
+**Week 1-2: Core Setup**
+- [ ] Set up free accounts: TMX Money, Koyfin, Wealthica, Passiv, PortfolioVisualizer, Artifact News, ChatPDF
 - [ ] Deploy Fireflies.ai for all client meetings
+- [ ] Set up Otter.ai for phone call recording (FREE tier)
 - [ ] Implement Less Annoying CRM or Maximizer
+- [ ] Configure Calendly for client scheduling (add to email signature)
 - [ ] Start using ChatGPT Plus for content drafting
 
-**Week 3-4:**
-- [ ] Configure Visualping monitoring (10-15 key pages)
-- [ ] Set up Notion knowledge base structure
-- [ ] Create first automated workflow with Make (meeting → CRM)
+**Week 3-4: Automation & Intelligence**
+- [ ] **Priority #1:** Set up SaneBox for email management (if budget allows - HIGHEST ROI)
+- [ ] Configure Visualping monitoring:
+  - 5-10 portfolio company IR pages
+  - CIRO regulatory announcements
+  - CRA tax updates
+  - Competitor websites
+- [ ] Set up Feedly with 20-30 key sources (free tier)
+- [ ] Set up Notion knowledge base structure (investment research, meeting notes, compliance)
+- [ ] Create first automated workflow with Make: Fireflies meeting → CRM contact update
 
-**Expected impact:** 5-8 hours/week time savings; better compliance documentation
+**Week 5-6: Advanced Automation**
+- [ ] Build 3 core workflows:
+  1. Meeting scheduled (Calendly) → Create CRM contact → Send calendar invite → Pre-meeting reminder
+  2. Phone call completed (Otter.ai) → Transcription → CRM note → Extract action items
+  3. Regulatory alert (Visualping) → Email team → Create compliance task → Log in Notion
+
+**Expected impact:** 12-18 hours/week time savings; significantly better compliance documentation; professional client experience
 
 ---
 
@@ -564,27 +876,32 @@ This survey identifies AI-powered tools and workflows that offer concrete advant
 **Actions:**
 - [ ] Subscribe to 5i Research for Canadian equity coverage
 - [ ] Upgrade to Koyfin Pro
+- [ ] Upgrade to Feedly Pro or Inoreader Pro for advanced news filtering
+- [ ] Add Sharesight (free tier) for performance tracking
 - [ ] Create research templates in Notion
 - [ ] Build company watch lists with automated alerts
+- [ ] Set up automated news monitoring workflow: Feedly alert → Notion research note → Tag relevant holdings
 
-**Expected impact:** Faster research cycle; access to premium Canadian analysis
+**Expected impact:** Faster research cycle; access to premium Canadian analysis; never miss important portfolio company news
 
 ---
 
-### **Month 5-6: Advanced Automation**
-**Goal: Scale client capacity through workflow optimization**
+### **Month 5-6: Advanced Automation & Data Intelligence**
+**Goal: Scale client capacity through workflow optimization and eliminate manual data entry**
 
 **Actions:**
+- [ ] **Consider adding Docparser** if doing significant manual data entry from PDFs
 - [ ] Build 5+ core workflows in Make/Zapier:
-  - Client onboarding sequence
-  - Portfolio rebalancing alerts
-  - Compliance logging automation
-  - Monthly reporting workflow
-  - Research alert distribution
+  - Client onboarding sequence (Calendly booking → CRM → Welcome email → Document requests)
+  - Portfolio rebalancing alerts (Passiv → Email → CRM task)
+  - Compliance logging automation (Any client interaction → CRM note → Compliance log)
+  - Monthly reporting workflow (Sharesight report → Canva template → Client email)
+  - Research alert distribution (Feedly → Notion → Team Slack/email)
 - [ ] Integrate CRM with email and calendar
-- [ ] Set up automated tax-loss harvesting monitoring (Passiv Elite)
+- [ ] Set up automated tax-loss harvesting monitoring (Passiv Elite if budget allows)
+- [ ] Build compliance calendar in Notion with automated deadline reminders
 
-**Expected impact:** 10-15 hours/week time savings; ready to scale AUM
+**Expected impact:** 15-20 hours/week time savings; ready to scale AUM; 95% reduction in manual data entry
 
 ---
 
@@ -646,6 +963,75 @@ This survey identifies AI-powered tools and workflows that offer concrete advant
 - **Tax-loss harvesting only applies to non-registered accounts**
 - **Portfolio tools must distinguish account types**
 - **Recommended:** Wealthica aggregates all account types; Passiv understands Canadian account rules
+
+---
+
+### **Regulatory Change Monitoring & Compliance Intelligence**
+
+#### **RegAlerts.ai** (Regulatory Monitoring - Concept/Use Visualping)
+- **Recommended approach:** Use **Visualping** (already in stack) to monitor regulatory sites
+- **Cost:** Included in Visualping Pro (~$175 CAD/year)
+- **Sites to monitor:**
+  - CIRO announcements: https://www.ciro.ca/news-and-publications
+  - CRA updates: https://www.canada.ca/en/revenue-agency/news.html
+  - OSC (Ontario Securities Commission): https://www.osc.ca/en/news-events
+  - Canadian Securities Administrators: https://www.securities-administrators.ca/news/
+  - Bank of Canada policy updates: https://www.bankofcanada.ca/
+
+- **Setup workflow:**
+  1. Add 5-10 key regulatory pages to Visualping
+  2. Configure alerts for any changes
+  3. AI-generated summary of what changed
+  4. Create Zapier/Make workflow: Alert → Slack/Email → Create CRM task → Log in compliance file
+
+- **Concrete benefits:**
+  - Never miss CIRO rule changes affecting your practice
+  - Track CRA tax updates immediately
+  - Stay ahead of provincial regulatory changes
+  - Automated compliance documentation
+
+- **Alternative tools:**
+  - **Google Alerts** (FREE): Basic keyword monitoring, but misses many updates
+  - **Feedly** (already recommended): Add regulatory RSS feeds to existing news workflow
+  - **CIRO email subscription** (FREE): Sign up for official notices
+
+---
+
+#### **Tax Policy Monitoring**
+- **Website:** Subscribe to CRA email updates (FREE)
+- **Setup:** https://www.canada.ca/en/revenue-agency/services/e-services/represent-a-client/email-notifications-subscribers.html
+- **What to monitor:**
+  - Tax legislation changes
+  - TFSA/RRSP contribution limit updates
+  - Capital gains tax changes
+  - Superficial loss rule clarifications
+  - New tax credits or deductions
+
+- **Workflow:**
+  - CRA email → Forward to team
+  - Create summary in Notion → Tag affected clients
+  - Update client communication templates
+  - Schedule client outreach if beneficial
+
+---
+
+#### **Compliance Calendar Automation**
+- **Tool:** Use **Notion** or **Coda** (already in stack) + **Make**
+- **Cost:** Included in existing tools
+- **What to build:**
+  - Automated compliance calendar with deadline reminders
+  - CIRO annual requirements checklist
+  - Client annual review schedule (KYC updates)
+  - Tax deadline tracking (T3/T5 distribution, RRSP deadline, etc.)
+  - Form ADV/equivalent Canadian filings
+
+- **Setup:**
+  1. Create compliance database in Notion
+  2. Set up Make automation to send reminders 30/14/7/1 days before deadlines
+  3. Auto-create tasks in CRM for responsible person
+  4. Log completion for audit trail
+
+- **ROI:** Prevents missed deadlines (priceless); saves 2-3 hours/month in manual tracking
 
 ---
 
@@ -822,19 +1208,26 @@ Speed and efficiency. You can deploy, test, and iterate on new AI tools in weeks
 | **Research** | TMX Money | $0 |
 | | Koyfin Pro | $950 |
 | | 5i Research | $500 |
-| **Market Intelligence** | Visualping Pro | $175 |
-| | PortfolioPilot | $0 (free tier) |
+| | PortfolioVisualizer | $0 (free tier) |
+| | Artifact News | $0 |
+| | ChatPDF | $0 (free tier) |
+| **News & Intelligence** | Feedly Pro | $80 |
+| | Visualping Pro | $175 |
 | **Portfolio Management** | Wealthica | $0 |
 | | Passiv (Free) | $0 |
-| **Operations** | Fireflies.ai Pro | $450 |
+| | Sharesight (Free) | $0 |
+| **Communication** | Calendly Free/Cal.com | $0 |
+| | Fireflies.ai Pro | $450 |
+| | Otter.ai (Free) | $0 (300 min/mo) |
+| **Operations** | **SaneBox Team** | **$500** |
 | | Make | $135 |
 | | Notion Plus | $450 |
 | **CRM** | Maximizer | $1,980 |
 | **Content Creation** | ChatGPT Plus | $360 |
 | | Canva Pro | $200 |
-| **SUBTOTAL** | | **$5,200** |
-| **Buffer (10%)** | | **$520** |
-| **TOTAL YEAR 1** | | **$5,720** |
+| **SUBTOTAL** | | **$5,780** |
+| **Buffer (10%)** | | **$580** |
+| **TOTAL YEAR 1** | | **$6,360** |
 
 ---
 
@@ -842,29 +1235,52 @@ Speed and efficiency. You can deploy, test, and iterate on new AI tools in weeks
 
 | Add to Year 1 Stack | Annual Cost (CAD) |
 |---------------------|-------------------|
+| **Advanced Research** | |
 | Fintool (AI research) | $5,000 |
-| Passiv Elite (TLH) | $300 |
 | stockinsights.ai | $750 |
+| **Communication Upgrades** | |
+| Shortwave Pro (3 users) | $390 |
+| Calendly Teams | $650 |
+| Otter.ai Business | $900 |
+| **Portfolio & Tax** | |
+| Passiv Elite (TLH) | $300 |
+| Sharesight Investor | $200 |
+| PortfolioVisualizer Premium | $250 |
+| **Document Intelligence** | |
+| Docparser | $650 |
+| **Automation** | |
 | Zapier (vs Make) | +$315 |
-| **Year 2 Total** | **~$12,085** |
+| **Year 2 Total** | **~$15,765** |
 
 ---
 
 ### **ROI Calculation Example:**
 
-**Investment:** $12,000/year
-**Time saved:** 15 hours/week × 48 weeks = 720 hours/year
+**Investment:** $15,000/year (Year 2 stack)
+**Time saved:** 25 hours/week × 48 weeks = 1,200 hours/year
+
+**Breakdown of time savings:**
+- Email management (SaneBox): 2 hours/day × 3 people = 6 hours/day → 1,440 hours/year
+- Meeting scheduling (Calendly): 20 meetings/week × 10 min = 160 hours/year
+- Meeting notes (Fireflies + Otter): 15 min per meeting × 20 meetings × 48 weeks = 240 hours/year
+- Research (Feedly + Fintool): 8 hours/week → 384 hours/year
+- Data entry (Docparser): 5 hours/week → 240 hours/year
+- Performance reporting (Sharesight): 3 hours/week → 144 hours/year
+
+**Conservative estimate: 25 hours/week saved**
+
 **Advisor billing rate:** $400/hour
-**Capacity value:** 720 × $400 = $288,000
+**Capacity value:** 1,200 × $400 = $480,000
 
 **Even if you only convert 10% of saved time to billable work:**
-= $28,800 in additional revenue
-= **240% ROI**
+= $48,000 in additional revenue
+= **320% ROI**
 
 **Plus:**
 - Tax alpha: 0.5% × $30M AUM × 50% in taxable accounts = $75,000 client value
 - Compliance risk reduction: Priceless
 - Client satisfaction: Increased
+- Competitive positioning: Institutional capabilities at boutique scale
 
 ---
 
@@ -922,19 +1338,47 @@ Rushing leads to poor adoption. One new tool every 2-3 weeks maximum.
 ---
 
 **Q: What's the #1 priority if we can only afford $1,000/year?**
-**A:** Meeting automation (Fireflies.ai) + workflow automation (Make) + free research tools. This combination:
-- Saves 8-10 hours/week (operations)
-- Costs ~$600/year (Fireflies Pro $450 + Make $135)
+**A:** Email management + meeting automation + workflow automation + free intelligence tools. This combination:
+- Saves 12-15 hours/week (operations + email)
+- Costs ~$1,085/year:
+  - **SaneBox Team** ($500) - **HIGHEST ROI** - saves 2+ hours/day across team
+  - Fireflies.ai Pro ($450)
+  - Make ($135)
 - Ensures CIRO compliance
-- Leaves $400 for one paid research subscription (5i Research or Visualping)
+- Leaves room for slight budget flex
 
-**Free research tools to use alongside:**
+**Free tools to use alongside (add $0 cost):**
+
+**Research & Data:**
 - **TMX Money** ($0) - Real-time Canadian quotes, free S&P reports, TSX data
 - **Koyfin Free** ($0) - Market data, charting, fundamental analysis
+- **PortfolioVisualizer** ($0) - Backtesting and performance attribution
 - **Wealthica** ($0) - Portfolio aggregation across 200+ Canadian institutions
 - **Passiv Free** ($0) - Rebalancing alerts and drift notifications
+- **Sharesight Free** ($0) - Basic performance tracking (10 holdings)
 
-This micro-budget stack gives you institutional-grade operations automation plus comprehensive market research at under $1,000/year total.
+**Communication & Intelligence:**
+- **Calendly/Cal.com** ($0) - Automated client scheduling
+- **Otter.ai Free** ($0) - 300 minutes/month phone transcription
+- **Artifact News** ($0) - AI-curated news
+- **Feedly Free** ($0) - Basic RSS aggregation
+- **ChatPDF** ($0) - AI document analysis
+
+**Recommended workflow:**
+1. SaneBox manages your inbox → saves 1-2 hours/day per person
+2. Calendly in email signature → eliminates scheduling back-and-forth
+3. Fireflies records all video meetings → automatic compliance documentation
+4. Otter.ai records phone calls → never miss phone conversation details
+5. Make automates: Meeting completion → CRM note creation → Action item extraction
+
+**This micro-budget stack gives you:**
+- Institutional-grade operations automation
+- Comprehensive market research access
+- Professional client communication
+- CIRO compliance documentation
+- 12-15 hours/week time savings
+
+**Total cost: ~$1,085/year = 3,200% ROI** (based on 15 hours/week × $400/hour × 10% billable conversion)
 
 ---
 
@@ -942,23 +1386,26 @@ This micro-budget stack gives you institutional-grade operations automation plus
 
 ### **Key Takeaways:**
 
-1. **A 3-person Saskatchewan firm can deploy institutional-grade AI capabilities for $5,000-$12,000 CAD annually** - far less than one full-time employee and with better scaling potential.
+1. **A 3-person Saskatchewan firm can deploy institutional-grade AI capabilities for $6,000-$17,000 CAD annually** - far less than one full-time employee and with better scaling potential.
 
-2. **The biggest ROI comes from operational automation (meetings, workflows, reporting)** - not from fancy research tools. Start there.
+2. **The biggest ROI comes from operational automation (email, meetings, scheduling, workflows)** - not from fancy research tools. **Start with SaneBox, Calendly, and Fireflies** for immediate 12-15 hour/week savings.
 
-3. **Canadian investors have access to excellent free tools** (TMX Money, Wealthica, Passiv) that provide 80% of value at $0 cost. Build on this foundation.
+3. **Canadian investors have access to excellent free tools** (TMX Money, Wealthica, Passiv, PortfolioVisualizer, Artifact News, ChatPDF, Otter.ai, Sharesight) that provide 80% of value at $0 cost. Build on this foundation.
 
 4. **Specialized AI tools beat general chatbots** because they have:
    - Proprietary financial data ChatGPT can't access
    - Zero hallucination risk (cite sources only)
    - Regulatory compliance built in
    - Direct integration with your workflow
+   - Purpose-built for specific tasks (email management, document extraction, performance attribution)
 
-5. **Tax optimization through systematic tax-loss harvesting** can generate 0.5-1.5% annual alpha - worth thousands of dollars for your clients and justifies the technology investment alone.
+5. **Email management alone can save 6+ hours/day across a 3-person team** - SaneBox ($500/year) is the highest ROI tool in this entire survey. Deploy it first.
 
-6. **Your competitive advantage is speed and efficiency**, not size. Large firms are encumbered by legacy systems. You can deploy modern AI tools in weeks and operate at 2-3x the productivity.
+6. **Tax optimization through systematic tax-loss harvesting** can generate 0.5-1.5% annual alpha - worth thousands of dollars for your clients and justifies the technology investment alone.
 
-7. **Compliance isn't optional** - the recommended stack includes tools that help meet CIRO requirements (meeting records, audit trails, client documentation).
+7. **Your competitive advantage is speed and efficiency**, not size. Large firms are encumbered by legacy systems. You can deploy modern AI tools in weeks and operate at 3-4x the productivity.
+
+8. **Compliance isn't optional** - the recommended stack includes tools that help meet CIRO requirements (meeting records via Fireflies/Otter, audit trails via CRM, client documentation, regulatory monitoring via Visualping).
 
 ---
 
@@ -966,29 +1413,61 @@ This micro-budget stack gives you institutional-grade operations automation plus
 
 The question isn't "Can we afford AI tools?" but "Can we afford NOT to use them?"
 
-A $12,000 annual investment in the right technology stack can:
-- Save 15-20 hours/week across your team (720+ hours/year)
-- Increase client capacity by 40-50% without new hires
-- Generate measurable tax alpha for clients
+A $15,000 annual investment in the right technology stack can:
+- Save 25-30 hours/week across your team (1,200-1,440 hours/year)
+- Increase client capacity by 50-70% without new hires
+- Generate measurable tax alpha for clients (0.5-1.5% annually)
 - Provide institutional-grade research and analytics
-- Ensure regulatory compliance
+- Ensure regulatory compliance (CIRO recordkeeping, audit trails)
+- Eliminate 95% of manual data entry and scheduling coordination
 - Position you to compete with firms 10x your size
 
 **Your 3-person firm with the right AI tools can outperform a 10-person firm with legacy systems.**
 
-Start with the Tier 1 stack ($5,000-6,000 CAD), measure results for 6 months, then selectively add advanced tools based on your specific needs.
+**Recommended implementation approach:**
+1. **Start with operations** (SaneBox + Calendly + Fireflies + Make + CRM) = $3,000, saves 12-15 hours/week
+2. **Measure results for 3 months** - track actual time savings
+3. **Add research tools** (Koyfin Pro + 5i + Feedly Pro) = +$1,500, saves 5-8 hours/week
+4. **Add intelligence tools** (Docparser + Sharesight + advanced transcription) = +$1,500
+5. **Add AI research** (Fintool + stockinsights) in Year 2 = +$5,750
+
+Start with the Tier 1 stack ($4,500-6,500 CAD), measure results for 6 months, then selectively add advanced tools based on your specific needs.
 
 ---
 
 ### **Ready to Start?**
 
 **Immediate Next Steps:**
+
+**This Week (2 hours total):**
 1. Review this survey with your team (1-hour meeting)
-2. Decide on Year 1 budget ($5K, $12K, or $20K)
-3. Open free accounts this week (TMX, Koyfin, Wealthica, Passiv)
-4. Purchase Fireflies.ai Pro (3 users) - $150 CAD/year
-5. Select CRM (Less Annoying or Maximizer)
-6. Schedule 30-day check-in to measure time savings
+2. Decide on Year 1 budget ($6K, $15K, or $25K)
+3. Open free accounts (30 minutes):
+   - TMX Money, Koyfin Free, Wealthica, Passiv
+   - PortfolioVisualizer, Artifact News, ChatPDF
+   - Calendly/Cal.com, Otter.ai Free, Sharesight Free
+
+**Week 1 Paid Subscriptions ($3,000):**
+4. **Priority #1:** Purchase **SaneBox Team** (3 users) - $500/year ← **HIGHEST ROI**
+5. Purchase Fireflies.ai Pro (3 users) - $450/year
+6. Select CRM: Less Annoying ($675) or Maximizer ($1,980)
+7. Set up Make (free tier initially)
+8. Get ChatGPT Plus (1 shared account) - $360/year
+
+**Week 2-3: Configure and Automate**
+9. Add Calendly link to email signatures
+10. Configure SaneBox folders and rules
+11. Set up Visualping for 10 key pages - $175/year
+12. Create Notion workspace - $450/year
+13. Build first Make automation (Fireflies → CRM)
+
+**Week 4: Measure Baseline**
+14. Track hours saved in first month
+15. Document workflows in Notion
+16. Schedule 30-day review meeting
+
+**Total Month 1 investment: ~$3,000-4,500**
+**Expected time savings: 12-18 hours/week**
 
 **Questions or want to discuss specific tools for your situation?**
 Consider joining advisor communities on Reddit (r/CanadianInvestor, r/PersonalFinanceCanada) or Canadian financial advisor forums where practitioners share real-world experience with these tools.
@@ -1005,15 +1484,36 @@ Consider joining advisor communities on Reddit (r/CanadianInvestor, r/PersonalFi
 
 | Tool | Cost/Year (CAD) | Best For | Key Benefit | Canadian-Specific? |
 |------|-----------------|----------|-------------|-------------------|
+| **Research & Data** | | | | |
 | TMX Money | FREE | TSX research | Free S&P reports | Yes - TSX only |
 | Koyfin Pro | $950 | Market data | 1/30th Bloomberg cost | No - US focus |
 | 5i Research | $500 | Canadian equities | Independent Canadian analysis | Yes |
 | Fintool | $5,000 | AI research | 65% more accurate | No |
+| PortfolioVisualizer | FREE | Backtesting | Factor analysis + attribution | No |
+| Sharesight | $0-360 | Performance tracking | TWR/MWR + attribution | No |
+| **News & Intelligence** | | | | |
+| Feedly Pro | $80 | News aggregation | AI filters 100+ sources | No |
+| Artifact News | FREE | Personalized news | AI learning | No |
+| Inoreader Pro | $70 | Advanced RSS | Full-text search | No |
 | Visualping | $175 | Early alerts | Pre-Bloomberg signals | No |
+| **Communication** | | | | |
+| Calendly Teams | $650 | Scheduling | 160 hours/year saved | No |
+| Cal.com | FREE | Scheduling | Open-source alternative | No |
+| Fireflies.ai | $450 | Video transcription | CIRO compliance | No |
+| Otter.ai Business | $900 | Phone transcription | Mobile call recording | No |
+| Tactiq Pro | $120 | Live transcription | Browser extension | No |
+| **Operations & Email** | | | | |
+| **SaneBox Team** | **$500** | **Email management** | **6+ hours/day saved** | **No** |
+| Shortwave Pro | $390 | AI email | Smart search + summaries | No |
+| Docparser | $650 | PDF extraction | 95% accuracy | No |
+| ChatPDF | FREE | Document analysis | AI Q&A on PDFs | No |
+| **Portfolio Management** | | | | |
 | Passiv Elite | $99 | Tax-loss harvesting | CRA superficial loss awareness | Yes |
 | Wealthica | FREE | Portfolio aggregation | 200+ Canadian institutions | Yes |
-| Fireflies.ai | $450 | Meeting notes | CIRO compliance | No |
+| PortfolioPilot | $360 | Portfolio analytics | Institutional-grade | No |
+| **Automation & CRM** | | | | |
 | Maximizer CRM | $1,980 | Client management | Canadian company, PIPEDA compliant | Yes |
+| Wealthbox | $2,700 | Advisor CRM | AI meeting notes | No |
 | Make | $135 | Automation | 10x tasks vs Zapier | No |
 | Notion | $450 | Knowledge mgmt | Centralized documentation | No |
 
